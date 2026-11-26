@@ -1,0 +1,154 @@
+{% extends "base.html" %}
+{% block title %}PM2.5 Forecast | AEROVISTA{% endblock %}
+{% block content %}
+<section class="page-hero">
+    <div class="eyebrow dark-eyebrow">MACHINE-LEARNING FORECAST</div>
+    <h1>Look one hour ahead.</h1>
+    <p>Generate a station-specific PM2.5 estimate using the trained V4 forecasting model.</p>
+</section>
+<section class="page-content">
+    <div class="forecast-notice"><strong>Important:</strong> Forecasts use the latest available historical station record. They are not live sensor readings or official AQI forecasts.</div>
+    <div class="panel control-panel">
+        <div class="select-grow"><label for="forecast-station">SELECT STATION</label><select id="forecast-station"><option value="">Loading stations&hellip;</option></select></div>
+        <button class="btn btn-primary" id="run-forecast">Generate prediction &#8594;</button>
+    </div>
+    <div id="forecast-status" class="page-status">Choose a station to begin.</div>
+    <div class="forecast-result panel" id="forecast-result">
+        <div class="forecast-result-top"><div><div class="eyebrow dark-eyebrow">MODEL OUTPUT</div><h2>One-hour PM2.5 estimate</h2></div><span class="model-chip">V4 MODEL</span></div>
+        <div class="forecast-number" id="forecast-value">&mdash; <small>&micro;g/m&sup3;</small></div>
+        <div class="forecast-details">
+            <div><span>STATION</span><strong id="forecast-station-name">?</strong></div>
+            <div><span>INPUT OBSERVATION</span><strong id="forecast-observation">?</strong></div>
+            <div><span>PREDICTION TARGET</span><strong id="forecast-target">?</strong></div>
+            <div><span>DATA CADENCE</span><strong id="forecast-cadence">?</strong></div>
+        </div>
+        <div class="forecast-foot" id="forecast-model-name">HistGradientBoostingRegressor V4</div>
+    </div>
+
+    <section class="panel table-panel live-forecast-panel">
+        <div class="panel-heading">
+            <div>
+                <div class="eyebrow dark-eyebrow">CPCB LIVE DATA</div>
+                <h2>Experimental live PM2.5 forecast</h2>
+                <p>Uses recent CPCB observations instead of historical Parquet records.</p>
+            </div>
+            <span class="model-chip">EXPERIMENTAL V4</span>
+        </div>
+
+        <div class="forecast-notice">
+            <strong>Research preview:</strong>
+            This estimate is experimental, not an official forecast.
+            Live-to-historical station identity and prediction accuracy have
+            not been independently validated.
+        </div>
+
+        <button class="btn btn-primary" id="run-live-forecast">
+            Generate live experimental estimate
+        </button>
+
+        <div id="live-forecast-status" class="page-status">
+            Select a station and request an experimental estimate.
+        </div>
+
+        <div id="live-forecast-result" hidden>
+            <div class="forecast-number" id="live-forecast-value">
+                &mdash; <small>&micro;g/m&sup3;</small>
+            </div>
+
+            <div class="forecast-details">
+                <div>
+                    <span>CPCB CANDIDATE STATION</span>
+                    <strong id="live-forecast-station">?</strong>
+                </div>
+                <div>
+                    <span>LATEST LIVE OBSERVATION</span>
+                    <strong id="live-forecast-observation">?</strong>
+                </div>
+                <div>
+                    <span>PREDICTION TARGET</span>
+                    <strong id="live-forecast-target">?</strong>
+                </div>
+                <div>
+                    <span>OBSERVATIONS USED</span>
+                    <strong id="live-forecast-inputs">?</strong>
+                </div>
+            </div>
+
+            <p id="live-forecast-warning" class="history-chart-note"></p>
+        </div>
+    </section>
+
+    <section class="forecast-history-section">
+        <div class="forecast-history-heading">
+            <div>
+                <div class="eyebrow dark-eyebrow">PAST OBSERVATIONS</div>
+                <h2>What was the PM2.5 level earlier?</h2>
+                <p>Actual historical readings recorded by the selected monitoring station.</p>
+            </div>
+        </div>
+
+        <div class="forecast-history-stats">
+            <div class="panel history-stat">
+                <span>LAST RECORDED PM2.5</span>
+                <strong id="historical-last-value">?</strong>
+                <small id="historical-last-time">Waiting for station data</small>
+            </div>
+            <div class="panel history-stat">
+                <span>HISTORICAL AVERAGE</span>
+                <strong id="historical-average">?</strong>
+                <small>Average of returned historical records</small>
+            </div>
+            <div class="panel history-stat">
+                <span>HIGHEST RECORDED PM2.5</span>
+                <strong id="historical-maximum">?</strong>
+                <small>Maximum in returned historical records</small>
+            </div>
+        </div>
+
+        <div class="panel table-panel forecast-history-chart-panel">
+            <div class="panel-heading">
+                <div>
+                    <div class="eyebrow dark-eyebrow">HISTORICAL TREND</div>
+                    <h2>Recorded PM2.5 over time</h2>
+                </div>
+                <span class="model-chip">ACTUAL + PREDICTED</span>
+            </div>
+            <div id="forecast-history-chart" class="forecast-history-chart">
+                <div class="empty-state">Select a station and generate a prediction to view its history.</div>
+            </div>
+            <div class="history-chart-note">
+                Historical values are recorded observations. The final forecast point is a model estimate.
+            </div>
+        </div>
+
+        <div class="panel table-panel">
+            <div class="panel-heading">
+                <div>
+                    <div class="eyebrow dark-eyebrow">PREVIOUS READINGS</div>
+                    <h2>Historical PM2.5 records</h2>
+                </div>
+            </div>
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr><th>DATE & TIME</th><th>PM2.5 (&micro;g/m&sup3;)</th><th>RECORD TYPE</th></tr>
+                    </thead>
+                    <tbody id="forecast-history-rows">
+                        <tr><td colspan="3">No historical readings loaded yet.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="history-chart-note" id="forecast-history-count"></div>
+        </div>
+    </section>
+
+
+    <div class="panel table-panel">
+        <div class="panel-heading"><div><div class="eyebrow dark-eyebrow">MODEL INPUTS</div><h2>Features used for this estimate</h2></div></div>
+        <div class="table-scroll"><table><thead><tr><th>FEATURE</th><th>VALUE</th></tr></thead><tbody id="forecast-features"><tr><td colspan="2">No prediction generated yet.</td></tr></tbody></table></div>
+    </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/pages.js') }}"></script>
+{% endblock %}

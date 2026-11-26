@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Station Explorer | AEROVISTA{% endblock %}
+{% block content %}
+<section class="page-hero">
+    <div class="eyebrow dark-eyebrow">MONITORING NETWORK</div>
+    <h1>Explore monitoring stations.</h1>
+    <p>Inspect historical PM2.5 observations and station-level trends from the project dataset.</p>
+</section>
+<section class="page-content">
+    <div class="panel control-panel">
+        <div>
+            <label for="station-select">SELECT A MONITORING STATION</label>
+            <select id="station-select"><option value="">Loading stations&hellip;</option></select>
+        </div>
+        <button class="btn btn-primary" id="load-station">Load station data &#8594;</button>
+    </div>
+    <div id="station-status" class="page-status">Loading station directory&hellip;</div>
+    <div class="stats-grid three-stats">
+        <article class="stat-card"><div class="stat-label">STATION RECORDS</div><div class="stat-value" id="station-records">?</div><div class="stat-foot">Returned observations</div></article>
+        <article class="stat-card"><div class="stat-label">AVERAGE PM2.5</div><div class="stat-value" id="station-mean">?</div><div class="stat-foot">&micro;g/m&sup3;</div></article>
+        <article class="stat-card"><div class="stat-label">MAXIMUM PM2.5</div><div class="stat-value" id="station-max">?</div><div class="stat-foot">&micro;g/m&sup3;</div></article>
+    </div>
+    <div class="panel chart-panel">
+        <div class="panel-heading"><div><div class="eyebrow dark-eyebrow">HISTORICAL + LIVE CPCB SERIES</div><h2>PM2.5 over time</h2></div><span class="small-muted">Separate historical and CPCB series</span></div>
+        <div id="station-chart" class="chart-area"><div class="empty-state">Select a station to view its history.</div></div>
+    </div>
+    <p class="disclaimer">Historical dataset observations and stored CPCB PM2.5 observations are shown as separate series. A CPCB station match may be a candidate mapping and is not necessarily independently verified.</p>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="{{ url_for('static', filename='js/pages.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,307 @@
+{
+  "step": 96,
+  "status": "COMPLETE",
+  "project": "Indian station-level PM2.5 one-hour forecasting rebuild",
+  "final_decision": {
+    "leading_model": "hist_gradient_boosting_v4_fulltrain.joblib",
+    "comparison_model": "hist_gradient_boosting_v3_sample750k.joblib",
+    "decision": "SELECT_FULL_DATA_V4",
+    "reason": [
+      "Full-data v4 improves all three regression metrics over v3 on complete 2022 validation.",
+      "Full-data v4 improves all three regression metrics over v3 on the core 2023 holdout.",
+      "Full-data v4 improves all three regression metrics over v3 on the recent supplementary holdout.",
+      "Full-data v4 also outperforms persistence on RMSE and R2 across the evaluated datasets."
+    ],
+    "limitations": [
+      "Recent supplementary unseen-station MAE remains worse than persistence.",
+      "The recent supplementary dataset contains 14 stations and uses 15-minute cadence.",
+      "The model has not yet undergone production or live forecasting validation.",
+      "Earlier lag provenance verification was sample-based, not exhaustive.",
+      "The indicative hourly PM2.5 category metrics are not official 24-hour AQI calculations.",
+      "The model uses a fixed set of eight features and may not generalize to all stations or future conditions."
+    ]
+  },
+  "training_report": {
+    "step": 93,
+    "status": "COMPLETE",
+    "training_rows": 10270378,
+    "features": [
+      "PM2_5_Current",
+      "Lag_1",
+      "Lag_2",
+      "Lag_3",
+      "Cadence_Minutes",
+      "Hour",
+      "DayOfWeek",
+      "Month"
+    ],
+    "target": "Target_PM2_5",
+    "model_type": "HistGradientBoostingRegressor",
+    "model_path": "C:\\ML_Project\\rebuild_v2\\models\\hist_gradient_boosting_v4_fulltrain.joblib",
+    "model_parameters": {
+      "categorical_features": "from_dtype",
+      "early_stopping": true,
+      "interaction_cst": null,
+      "l2_regularization": 1.0,
+      "learning_rate": 0.08,
+      "loss": "squared_error",
+      "max_bins": 255,
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_iter": 100,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 50,
+      "monotonic_cst": null,
+      "n_iter_no_change": 10,
+      "quantile": null,
+      "random_state": 42,
+      "scoring": "loss",
+      "tol": 1e-07,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "iterations_used": 100,
+    "data_load_seconds": 0.393,
+    "training_seconds": 28.631,
+    "available_ram_before_gb": 5.109,
+    "available_ram_after_load_gb": 3.656,
+    "available_ram_after_training_gb": 3.948,
+    "note": "Trained on all quality-filtered training rows. No validation or test data used for fitting."
+  },
+  "validation_report": {
+    "step": 94,
+    "status": "COMPLETE",
+    "dataset": "C:\\ML_Project\\rebuild_v2\\data\\quality_filtered\\validation_quality_filtered.parquet",
+    "rows_evaluated": 3228951,
+    "batches": 33,
+    "batch_size": 100000,
+    "evaluation_seconds": 8.398,
+    "models": {
+      "full_data_v4": "C:\\ML_Project\\rebuild_v2\\models\\hist_gradient_boosting_v4_fulltrain.joblib",
+      "sample_750k_v3": "C:\\ML_Project\\rebuild_v2\\models\\hist_gradient_boosting_v3_sample750k.joblib"
+    },
+    "results": {
+      "full_data_v4": {
+        "all": {
+          "rows": 3228951,
+          "MAE": 8.147215412835793,
+          "RMSE": 20.098812900765274,
+          "R2": 0.8761199453245497
+        },
+        "seen": {
+          "rows": 2971130,
+          "MAE": 8.208589438785243,
+          "RMSE": 20.165242192275862,
+          "R2": 0.877461614393916
+        },
+        "unseen": {
+          "rows": 257821,
+          "MAE": 7.439940948307348,
+          "RMSE": 19.316803129577337,
+          "R2": 0.848850365794989
+        }
+      },
+      "sample_750k_v3": {
+        "all": {
+          "rows": 3228951,
+          "MAE": 8.182430658420175,
+          "RMSE": 20.199020296777253,
+          "R2": 0.8748815992118197
+        },
+        "seen": {
+          "rows": 2971130,
+          "MAE": 8.244923266808199,
+          "RMSE": 20.268267091049108,
+          "R2": 0.8762063104247002
+        },
+        "unseen": {
+          "rows": 257821,
+          "MAE": 7.4622656464160935,
+          "RMSE": 19.38317607225951,
+          "R2": 0.8478098746283635
+        }
+      },
+      "persistence": {
+        "all": {
+          "rows": 3228951,
+          "MAE": 8.383470827288726,
+          "RMSE": 21.863761614622817,
+          "R2": 0.8534079761969066
+        },
+        "seen": {
+          "rows": 2971130,
+          "MAE": 8.472585875884894,
+          "RMSE": 21.96262331718456,
+          "R2": 0.8546437549014501
+        },
+        "unseen": {
+          "rows": 257821,
+          "MAE": 7.356508732131514,
+          "RMSE": 20.690418934309427,
+          "R2": 0.8265895913540733
+        }
+      }
+    },
+    "note": "Both models evaluated on identical full validation rows. Persistence baseline included. Validation data was not used for fitting."
+  },
+  "holdout_report": {
+    "step": 95,
+    "status": "COMPLETE",
+    "models": {
+      "full_data_v4": "C:\\ML_Project\\rebuild_v2\\models\\hist_gradient_boosting_v4_fulltrain.joblib",
+      "sample_750k_v3": "C:\\ML_Project\\rebuild_v2\\models\\hist_gradient_boosting_v3_sample750k.joblib"
+    },
+    "features": [
+      "PM2_5_Current",
+      "Lag_1",
+      "Lag_2",
+      "Lag_3",
+      "Cadence_Minutes",
+      "Hour",
+      "DayOfWeek",
+      "Month"
+    ],
+    "batch_size": 100000,
+    "evaluation_seconds": 3.359,
+    "datasets": {
+      "core_test": {
+        "rows_evaluated": 966909,
+        "batches": 10,
+        "groups": {
+          "full_data_v4": {
+            "all": {
+              "rows": 966909,
+              "MAE": 9.65389131483145,
+              "RMSE": 22.699282975638198,
+              "R2": 0.8710276212600391
+            },
+            "seen": {
+              "rows": 726685,
+              "MAE": 9.882784352019685,
+              "RMSE": 22.862941240981787,
+              "R2": 0.8772380462953913
+            },
+            "unseen": {
+              "rows": 240224,
+              "MAE": 8.961482826382628,
+              "RMSE": 22.196866857815955,
+              "R2": 0.8357630139588488
+            }
+          },
+          "sample_750k_v3": {
+            "all": {
+              "rows": 966909,
+              "MAE": 9.70455016433675,
+              "RMSE": 22.84655315171505,
+              "R2": 0.8693486783942979
+            },
+            "seen": {
+              "rows": 726685,
+              "MAE": 9.93515968443439,
+              "RMSE": 22.985342275750252,
+              "R2": 0.8759200695079389
+            },
+            "unseen": {
+              "rows": 240224,
+              "MAE": 9.006949262211421,
+              "RMSE": 22.42148221893291,
+              "R2": 0.8324222902202362
+            }
+          },
+          "persistence": {
+            "all": {
+              "rows": 966909,
+              "MAE": 9.937925078034485,
+              "RMSE": 24.307096494483396,
+              "R2": 0.8521100703983904
+            },
+            "seen": {
+              "rows": 726685,
+              "MAE": 10.211013933037592,
+              "RMSE": 24.389856142784318,
+              "R2": 0.8602930316456447
+            },
+            "unseen": {
+              "rows": 240224,
+              "MAE": 9.111822879261968,
+              "RMSE": 24.055012663843353,
+              "R2": 0.8071148503897887
+            }
+          }
+        }
+      },
+      "recent_supplementary_test": {
+        "rows_evaluated": 598682,
+        "batches": 6,
+        "groups": {
+          "full_data_v4": {
+            "all": {
+              "rows": 598682,
+              "MAE": 7.355144111257045,
+              "RMSE": 19.983818274831044,
+              "R2": 0.7137709781439223
+            },
+            "seen": {
+              "rows": 244472,
+              "MAE": 7.963003278196496,
+              "RMSE": 16.187878911894668,
+              "R2": 0.8454528252405369
+            },
+            "unseen": {
+              "rows": 354210,
+              "MAE": 6.935606135875149,
+              "RMSE": 22.22880667380873,
+              "R2": 0.5630929808868946
+            }
+          },
+          "sample_750k_v3": {
+            "all": {
+              "rows": 598682,
+              "MAE": 7.374139745699614,
+              "RMSE": 20.29538897021875,
+              "R2": 0.7047761216076065
+            },
+            "seen": {
+              "rows": 244472,
+              "MAE": 7.983195958322763,
+              "RMSE": 16.21306599486269,
+              "R2": 0.844971524284404
+            },
+            "unseen": {
+              "rows": 354210,
+              "MAE": 6.953775582032843,
+              "RMSE": 22.688502967658273,
+              "R2": 0.5448354744366348
+            }
+          },
+          "persistence": {
+            "all": {
+              "rows": 598682,
+              "MAE": 7.310213212051867,
+              "RMSE": 21.602991039389217,
+              "R2": 0.6655089560494825
+            },
+            "seen": {
+              "rows": 244472,
+              "MAE": 8.206436064015358,
+              "RMSE": 17.376807120000265,
+              "R2": 0.8219175437949907
+            },
+            "unseen": {
+              "rows": 354210,
+              "MAE": 6.691649667642565,
+              "RMSE": 24.091245879608675,
+              "R2": 0.48681347465176694
+            }
+          }
+        }
+      }
+    },
+    "note": "Both models evaluated on identical untouched holdout rows. Recent supplementary population reported separately."
+  },
+  "earlier_project_summary": "C:\\ML_Project\\rebuild_v2\\reports\\step91_final_model_selection.json",
+  "metrics_csv": "C:\\ML_Project\\rebuild_v2\\reports\\step96_complete_metrics.csv",
+  "metric_rows": 27,
+  "recommendation": "Use full-data v4 as the leading research candidate. Retain v3 as a comparison model. Complete deployment and operational validation before production use."
+}

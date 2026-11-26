@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% block title %}City Comparison | AEROVISTA{% endblock %}
+{% block content %}
+<section class="page-hero">
+    <div class="eyebrow dark-eyebrow">REGIONAL INSIGHTS</div>
+    <h1>Compare places across India.</h1>
+    <p>Explore average historical PM2.5 levels by city or state using available station mappings.</p>
+</section>
+<section class="page-content">
+    <div class="panel control-panel compare-controls">
+        <div><label for="compare-level">GROUP BY</label><select id="compare-level"><option value="city">Cities</option><option value="state">States</option></select></div>
+        <div><label for="compare-limit">NUMBER OF RESULTS</label><select id="compare-limit"><option value="10">Top 10</option><option value="15" selected>Top 15</option><option value="25">Top 25</option><option value="50">Top 50</option></select></div>
+        <button class="btn btn-primary" id="load-comparison">Update comparison &#8594;</button>
+    </div>
+    <div id="compare-status" class="page-status">Loading comparison data&hellip;</div>
+    <div class="panel chart-panel">
+        <div class="panel-heading"><div><div class="eyebrow dark-eyebrow">DATASET RANKING</div><h2>Average PM2.5 by region</h2></div><span class="small-muted">&micro;g/m&sup3;</span></div>
+        <div id="comparison-chart" class="chart-area"><div class="empty-state">Loading regional comparison&hellip;</div></div>
+    </div>
+    <div class="panel table-panel">
+        <div class="panel-heading"><div><div class="eyebrow dark-eyebrow">UNDERLYING RESULTS</div><h2>Regional data</h2></div></div>
+        <div class="table-scroll"><table><thead><tr><th>PLACE</th><th>AVG. PM2.5</th><th>RECORDS</th><th>STATIONS</th></tr></thead><tbody id="comparison-rows"><tr><td colspan="4">Loading&hellip;</td></tr></tbody></table></div>
+    </div>
+    <p class="disclaimer">Rankings are calculated from historical records joined to the station-coordinate lookup. They are not current AQI rankings.</p>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="{{ url_for('static', filename='js/pages.js') }}"></script>
+{% endblock %}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#102b35">
+    <meta name="description" content="AEROVISTA &mdash; India's air quality data and PM2.5 forecasting platform.">
+    <title>{% block title %}AEROVISTA | India Air Quality Platform{% endblock %}</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    {% block head %}{% endblock %}
+</head>
+<body>
+    <header class="topbar">
+        <a class="brand" href="/">
+            <span class="brand-mark"><span></span><span></span><span></span></span>
+            <span class="brand-name">AEROVISTA<small>INDIA AIR QUALITY PLATFORM</small></span>
+        </a>
+        <nav class="main-nav">
+            <a class="{{ 'active' if request.path == '/' else '' }}" href="/">Overview</a>
+            <a class="{{ 'active' if request.path.startswith('/stations') else '' }}" href="/stations">Stations</a>
+            <a class="{{ 'active' if request.path.startswith('/compare') else '' }}" href="/compare">City comparison</a>
+            <a class="{{ 'active' if request.path.startswith('/forecast') else '' }}" href="/forecast">Forecast</a>
+            <a class="{{ 'active' if request.path.startswith('/performance') else '' }}" href="/performance">Model performance</a>
+        </nav>
+        <div class="topbar-right"><span class="status-dot"></span><span>Research platform</span></div>
+    </header>
+
+    <main>{% block content %}{% endblock %}</main>
+
+    <footer class="footer">
+        <div class="footer-brand">AEROVISTA</div>
+        <span>India Air Quality Platform</span>
+        <span>Historical dataset analysis &middot; Model-based forecasting</span>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>

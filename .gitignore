@@ -1,0 +1,35 @@
+﻿# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Large dataset (host separately)
+pm25_features_dataset.parquet
+
+# Backups and temporary files
+*.bak
+*.backup*
+*.before*
+*.pre_*
+*.unitfix_backup*
+*.encoding_backup*
+*.corrected_test
+*.ascii_test
+*.line_test
+*.isolation_test
+*.pre_ascii*
+
+# Additional temporary backups
+*.live_chart_backup_*

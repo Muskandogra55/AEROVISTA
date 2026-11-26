@@ -1,0 +1,471 @@
+Station_ID,Correct_State,City,Agency,Station_Location,Mapping_Source,Latitude,Longitude,Verification_Status,Coordinate_Level,Source,Notes,Coordinate_Source
+AP001,Andhra_Pradesh,Tirupati,APPCB,"Tirumala, Tirupati ",stations_info.csv,,,,,,,
+AP002,Andhra_Pradesh,Vijayawada,APPCB,"PWD Grounds, Vijayawada ",stations_info.csv,16.50745,80.6466,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AP003,Andhra_Pradesh,Visakhapatnam,APPCB,"GVM Corporation, Visakhapatnam ",stations_info.csv,17.68009,83.20161,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AP004,Andhra_Pradesh,Rajamahendravaram,APPCB,"Anand Kala Kshetram, Rajamahendravaram ",stations_info.csv,,,,,,,
+AP005,Andhra_Pradesh,Amaravati,APPCB,"Secretariat, Amaravati ",stations_info.csv,,,,,,,
+AP006,Andhra_Pradesh,Anantapur,APPCB,"Gulzarpet, Anantapur ",stations_info.csv,14.67784,77.60813,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AP007,Andhra_Pradesh,Chittoor,APPCB,"Gangineni Cheruvu, Chittoor ",stations_info.csv,13.21055,79.0956,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AP008,Andhra_Pradesh,Tirupati,APPCB,"Vaikuntapuram, Tirupati ",stations_info.csv,,,,,,,
+AP009,Andhra_Pradesh,Vijayawada,APPCB,"Kanuru, Vijayawada ",stations_info.csv,16.50745,80.6466,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AP010,Andhra_Pradesh,Kadapa,APPCB,"Yerramukkapalli, Kadapa ",stations_info.csv,14.47995,78.82346,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AR001,Arunachal_Pradesh,Naharlagun,APSPCB,"Naharlagun, Naharlagun ",stations_info.csv,27.10467,93.69518,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AS001,Assam,Guwahati,PCBA,"Railway Colony, Guwahati ",stations_info.csv,26.1844,91.7458,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AS002,Assam,Guwahati,PCBA,"Pan Bazaar, Guwahati ",stations_info.csv,26.1844,91.7458,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AS003,Assam,Guwahati,PCBA,"IITG, Guwahati ",stations_info.csv,26.1844,91.7458,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AS004,Assam,Sivasagar,PCBA,"Girls College, Sivasagar ",stations_info.csv,,,,,,,
+AS005,Assam,Nalbari,PCBA,"Bata Chowk, Nalbari ",stations_info.csv,,,,,,,
+AS006,Assam,Guwahati,PCBA,"LGBI Airport, Guwahati ",stations_info.csv,26.1844,91.7458,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AS007,Assam,Byrnihat,PCBA,"Central Academy for SFS, Byrnihat ",stations_info.csv,26.071318,91.87488,Station Location Match,Monitoring-site reference,CPCB station coordinate dataset,CASFOS Assam-side monitoring location; station code 1056,CPCB station coordinate dataset
+AS008,Assam,Silchar,PCBA,"Tarapur, Silchar ",stations_info.csv,24.82733,92.79787,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AS009,Assam,Nagaon,PCBA,"Christianpatty, Nagaon ",stations_info.csv,,,,,,,
+BR001,Bihar,Patna,BSPCB,"IGSC Planetarium Complex, Patna ",stations_info.csv,25.59408,85.13563,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR002,Bihar,Muzaffarpur,BSPCB,"Muzaffarpur Collectorate, Muzaffarpur ",stations_info.csv,26.12259,85.39055,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR003,Bihar,Gaya,BSPCB,"Collectorate, Gaya ",stations_info.csv,24.79686,85.00385,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR004,Bihar,Patna,BSPCB,"Samanpura, Patna ",stations_info.csv,25.59408,85.13563,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR005,Bihar,Patna,BSPCB,"Rajbansi Nagar, Patna ",stations_info.csv,25.59408,85.13563,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR006,Bihar,Patna,BSPCB,"Muradpur, Patna ",stations_info.csv,25.59408,85.13563,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR007,Bihar,Hajipur,BSPCB,"Industrial Area, Hajipur ",stations_info.csv,,,,,,,
+BR008,Bihar,Patna,BSPCB,"DRM Office Danapur, Patna ",stations_info.csv,25.59408,85.13563,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR009,Bihar,Gaya,BSPCB,"SFTI Kusdihra, Gaya ",stations_info.csv,24.79686,85.00385,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR010,Bihar,Patna,BSPCB,"Govt. High School Shikarpur, Patna ",stations_info.csv,25.59408,85.13563,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR011,Bihar,Muzaffarpur,BSPCB,"Buddha Colony, Muzaffarpur ",stations_info.csv,26.12259,85.39055,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR012,Bihar,Rajgir,BSPCB,"Dangi Tola, Rajgir ",stations_info.csv,,,,,,,
+BR013,Bihar,Bihar Sharif,BSPCB,"D M Colony, Bihar Sharif ",stations_info.csv,,,,,,,
+BR014,Bihar,Motihari,BSPCB,"Gandak Colony, Motihari ",stations_info.csv,,,,,,,
+BR015,Bihar,Bettiah,BSPCB,"Kamalnath Nagar, Bettiah ",stations_info.csv,26.80229,84.50311,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR016,Bihar,Darbhanga,BSPCB,"Town Hall   Lal Bagh, Darbhanga ",stations_info.csv,26.15216,85.89707,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR017,Bihar,Sasaram,BSPCB,"Dada Peer, Sasaram ",stations_info.csv,,,,,,,
+BR018,Bihar,Munger,BSPCB,"Town Hall, Munger ",stations_info.csv,25.37459,86.47455,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR019,Bihar,Muzaffarpur,BSPCB,"MIT Daudpur Kothi, Muzaffarpur ",stations_info.csv,26.12259,85.39055,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR020,Bihar,Chhapra,BSPCB,"Darshan Nagar, Chhapra ",stations_info.csv,26.40049,85.37209,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR021,Bihar,Bhagalpur,BSPCB,"Mayaganj, Bhagalpur ",stations_info.csv,25.24446,86.97183,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR022,Bihar,Aurangabad,BSPCB,"Gurdeo Nagar, Aurangabad ",stations_info.csv,,,,,,,
+BR023,Bihar,Bhagalpur,BSPCB,"DM Office_Kachari Chowk, Bhagalpur ",stations_info.csv,25.24446,86.97183,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR024,Bihar,Manguraha,BSPCB,"Forest Rest House, Manguraha ",stations_info.csv,,,,,,,
+BR025,Bihar,Purnia,BSPCB,"Mariam Nagar, Purnia ",stations_info.csv,,,,,,,
+BR026,Bihar,Gaya,BSPCB,"Kareemganj, Gaya ",stations_info.csv,24.79686,85.00385,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR027,Bihar,Buxar,BSPCB,"Central Jail, Buxar ",stations_info.csv,25.57548,83.98043,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR028,Bihar,Saharsa,BSPCB,"Police Line, Saharsa ",stations_info.csv,,,,,,,
+BR029,Bihar,Kishanganj,BSPCB,"SDM Office_Khagra, Kishanganj ",stations_info.csv,,,,,,,
+BR030,Bihar,Araria,BSPCB,"Kharahiya Basti, Araria ",stations_info.csv,25.3605,86.69298,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR031,Bihar,Siwan,BSPCB,"Chitragupta Nagar, Siwan ",stations_info.csv,,,,,,,
+BR032,Bihar,Katihar,BSPCB,"Mirchaibari, Katihar ",stations_info.csv,25.53852,87.57044,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR033,Bihar,Arrah,BSPCB,"New DM Office, Arrah ",stations_info.csv,25.55629,84.66335,Verified City Match,City-Level,,,Open-Meteo Geocoding
+BR034,Bihar,Samastipur,BSPCB,"DM Office_Kasipur, Samastipur ",stations_info.csv,,,,,,,
+BR035,Bihar,Begusarai,BSPCB,"DRCC Anandpur, Begusarai ",stations_info.csv,25.41853,86.13389,Verified City Match,City-Level,,,Open-Meteo Geocoding
+CG001,Chhattisgarh,Bilaspur,NTPC,"Mangala, Bilaspur ",stations_info.csv,,,,,,,
+CG002,Chhattisgarh,Bhilai,Bhilai Steel Plant,"Civic Center, Bhilai ",stations_info.csv,,,,,,,
+CG003,Chhattisgarh,Korba,CECB,"Urja Nagar, Korba ",stations_info.csv,22.3458,82.69633,Verified City Match,City-Level,,,Open-Meteo Geocoding
+CG004,Chhattisgarh,Raipur,CECB,"Bhatagaon New ISBT, Raipur ",stations_info.csv,21.23333,81.63333,Verified City Match,City-Level,,,Open-Meteo Geocoding
+CG005,Chhattisgarh,Bhilai,CECB,"Hathkhoj, Bhilai ",stations_info.csv,,,,,,,
+CG006,Chhattisgarh,Bhilai,CECB,"32Bungalows, Bhilai ",stations_info.csv,,,,,,,
+CG007,Chhattisgarh,Raipur,CECB,"Krishak Nagar, Raipur ",stations_info.csv,21.23333,81.63333,Verified City Match,City-Level,,,Open-Meteo Geocoding
+CG008,Chhattisgarh,Korba,CECB,"Rampur, Korba ",stations_info.csv,22.3458,82.69633,Verified City Match,City-Level,,,Open-Meteo Geocoding
+CG009,Chhattisgarh,Raipur,CECB,"Siltara Phase II, Raipur ",stations_info.csv,21.23333,81.63333,Verified City Match,City-Level,,,Open-Meteo Geocoding
+CG010,Chhattisgarh,Raipur,CECB,"AIIMS, Raipur ",stations_info.csv,21.23333,81.63333,Verified City Match,City-Level,,,Open-Meteo Geocoding
+CG011,Chhattisgarh,Tumidih,CECB,"OP Jindal Industrial Park, Tumidih ",stations_info.csv,21.78534,82.87393,Verified City Match,City-Level,,,Open-Meteo Geocoding
+CG012,Chhattisgarh,Kunjemura,CECB,"OP Jindal School, Kunjemura ",stations_info.csv,22.12665,83.483212,Station Location Match,Monitoring-site reference,Air-quality station coordinate dataset,"Matches OP Jindal School, Kunjemura",Air-quality station coordinate dataset
+CG013,Chhattisgarh,Milupara,CECB,"Govt. Higher Secondary School, Milupara ",stations_info.csv,,,,,,,
+CG014,Chhattisgarh,Chhal,CECB,"Nawapara SECL Colony, Chhal ",stations_info.csv,,,,,,,
+CH001,Chandigarh,Chandigarh,CPCC,"Sector 25, Chandigarh ",stations_info.csv,30.73629,76.7884,Verified City Match,City-Level,,,Open-Meteo Geocoding
+CH002,Chandigarh,Chandigarh,CPCC,"Sector 22, Chandigarh ",stations_info.csv,30.73629,76.7884,Verified City Match,City-Level,,,Open-Meteo Geocoding
+CH003,Chandigarh,Chandigarh,CPCC,"Sector 53, Chandigarh ",stations_info.csv,30.73629,76.7884,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL001,Delhi,Delhi,CPCB,"ITO, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL002,Delhi,Delhi,CPCB,"Shadipur, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL003,Delhi,Delhi,CPCB,"Sirifort, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL004,Delhi,Delhi,CPCB,"NSIT Dwarka, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL005,Delhi,Delhi,CPCB,"IHBAS, Dilshad Garden, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL006,Delhi,Delhi,CPCB,"DTU, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL007,Delhi,Delhi,IMD,"Burari Crossing, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL008,Delhi,Delhi,IMD,"North Campus, DU, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL009,Delhi,Delhi,IMD,"Pusa, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL010,Delhi,Delhi,IMD,"CRRI Mathura Road, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL011,Delhi,Delhi,IMD,"Aya Nagar, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL012,Delhi,Delhi,DPCC,"Mandir Marg, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL013,Delhi,Delhi,DPCC,"R K Puram, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL014,Delhi,Delhi,DPCC,"Punjabi Bagh, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL015,Delhi,Delhi,DPCC,"Anand Vihar, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL016,Delhi,Delhi,IMD,"IGI Airport (T3), Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL017,Delhi,Delhi,IMD,"Lodhi Road, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL018,Delhi,Delhi,CPCB,"East Arjun Nagar, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL019,Delhi,Delhi,DPCC,"Okhla Phase 2, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL020,Delhi,Delhi,DPCC,"Wazirpur, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL021,Delhi,Delhi,DPCC,"Najafgarh, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL022,Delhi,Delhi,DPCC,"Narela, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL023,Delhi,Delhi,DPCC,"Sonia Vihar, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL024,Delhi,Delhi,DPCC,"Rohini, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL025,Delhi,Delhi,DPCC,"Nehru Nagar, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL026,Delhi,Delhi,DPCC,"Vivek Vihar, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL027,Delhi,Delhi,DPCC,"Patparganj, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL028,Delhi,Delhi,DPCC,"Dr. Karni Singh Shooting Range, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL029,Delhi,Delhi,DPCC,"Major Dhyan Chand National Stadium, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL030,Delhi,Delhi,DPCC,"Dwarka Sector 8, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL031,Delhi,Delhi,DPCC,"Ashok Vihar, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL032,Delhi,Delhi,DPCC,"Jawaharlal Nehru Stadium, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL033,Delhi,Delhi,DPCC,"Jahangirpuri, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL034,Delhi,Delhi,DPCC,"Sri Aurobindo Marg, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL035,Delhi,Delhi,DPCC,"Bawana, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL036,Delhi,Delhi,DPCC,"Mundka, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL037,Delhi,Delhi,DPCC,"Pusa, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL038,Delhi,Delhi,DPCC,"Alipur, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL039,Delhi,Delhi,IITM,"Lodhi Road, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+DL040,Delhi,Delhi,IITM,"Chandni Chowk, Delhi ",stations_info.csv,28.65195,77.23149,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ001,Gujarat,Ahmedabad,GPCB,"Maninagar, Ahmedabad ",stations_info.csv,23.02579,72.58727,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ002,Gujarat,Ankleshwar,GPCB,"GIDC, Ankleshwar ",stations_info.csv,21.63236,72.99001,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ003,Gujarat,Vapi,GPCB,"Phase 1 GIDC, Vapi ",stations_info.csv,20.37175,72.90493,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ004,Gujarat,Vatva,GPCB,"Phase 4 GIDC, Vatva ",stations_info.csv,22.969611,72.6435,Station Location Match,Monitoring-site reference,GPCB station coordinate dataset,Phase-4 GIDC monitoring station,GPCB station coordinate dataset
+GJ005,Gujarat,Gandhinagar,GPCB,"Sector 10, Gandhinagar ",stations_info.csv,23.21667,72.68333,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ006,Gujarat,Nandesari,Nandesari Ind. Association,"GIDC, Nandesari ",stations_info.csv,,,,,,,
+GJ007,Gujarat,Gandhinagar,IITM,"IIPHG Lekawada, Gandhinagar ",stations_info.csv,23.21667,72.68333,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ008,Gujarat,Gandhinagar,IITM,"GIFT City, Gandhinagar ",stations_info.csv,23.21667,72.68333,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ009,Gujarat,Ahmedabad,IITM,"SVPI Airport Hansol, Ahmedabad ",stations_info.csv,23.02579,72.58727,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ010,Gujarat,Ahmedabad,IITM,"Chandkheda, Ahmedabad ",stations_info.csv,23.02579,72.58727,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ011,Gujarat,Ahmedabad,IITM,"Rakhial, Ahmedabad ",stations_info.csv,23.02579,72.58727,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ012,Gujarat,Ahmedabad,IITM,"SAC ISRO Bopal, Ahmedabad ",stations_info.csv,23.02579,72.58727,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ013,Gujarat,Ahmedabad,IITM,"Gyaspur, Ahmedabad ",stations_info.csv,23.02579,72.58727,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ014,Gujarat,Ahmedabad,IITM,"Raikhad, Ahmedabad ",stations_info.csv,23.02579,72.58727,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ015,Gujarat,Ahmedabad,IITM,"SAC ISRO Satellite, Ahmedabad ",stations_info.csv,23.02579,72.58727,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ016,Gujarat,Ahmedabad,IITM,"Sardar Vallabhbhai Patel Stadium, Ahmedabad ",stations_info.csv,23.02579,72.58727,Verified City Match,City-Level,,,Open-Meteo Geocoding
+GJ017,Gujarat,Surat,SMC,"Science Center, Surat ",stations_info.csv,21.19594,72.83023,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HP001,Himachal_Pradesh,Baddi,HPPCB,"HIMUDA Complex Phase 1, Baddi ",stations_info.csv,,,,,,,
+HR001,Haryana,Faridabad,HSPCB,"Sector  16A, Faridabad ",stations_info.csv,28.41124,77.31316,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR002,Haryana,Gurugram,HSPCB,"Vikas Sadan, Gurugram ",stations_info.csv,28.4601,77.02635,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR003,Haryana,Panchkula,HSPCB,"Sector 6, Panchkula ",stations_info.csv,30.69461,76.8504,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR004,Haryana,Rohtak,HSPCB,"MD University, Rohtak ",stations_info.csv,28.89447,76.58917,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR005,Haryana,Gurugram,IMD,"NISE Gwal Pahari, Gurugram ",stations_info.csv,28.4601,77.02635,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR006,Haryana,Manesar,HSPCB,"Sector 2 IMT, Manesar ",stations_info.csv,,,,,,,
+HR007,Haryana,Sonipat,HSPCB,"Murthal, Sonipat ",stations_info.csv,,,,,,,
+HR008,Haryana,Bhiwani,HSPCB,"H.B. Colony, Bhiwani ",stations_info.csv,,,,,,,
+HR009,Haryana,Jind,HSPCB,"Police Lines, Jind ",stations_info.csv,,,,,,,
+HR010,Haryana,Dharuhera,HSPCB,"Municipal Corporation Office, Dharuhera ",stations_info.csv,,,,,,,
+HR011,Haryana,Bahadurgarh,HSPCB,"Arya Nagar, Bahadurgarh ",stations_info.csv,28.69287,76.93555,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR012,Haryana,Yamuna Nagar,HSPCB,"Gobind Pura, Yamuna Nagar ",stations_info.csv,,,,,,,
+HR013,Haryana,Ballabgarh,HSPCB,"Nathu Colony, Ballabgarh ",stations_info.csv,28.33729,77.32633,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR014,Haryana,Ambala,HSPCB,"Patti Mehar, Ambala ",stations_info.csv,,,,,,,
+HR015,Haryana,Kurukshetra,HSPCB,"Sector 7, Kurukshetra ",stations_info.csv,29.9657,76.837,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR016,Haryana,Panipat,HSPCB,"Sector 18, Panipat ",stations_info.csv,29.38747,76.96825,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR017,Haryana,Fatehabad,HSPCB,"Huda Sector, Fatehabad ",stations_info.csv,,,,,,,
+HR018,Haryana,Mandikhera,HSPCB,"General Hospital, Mandikhera ",stations_info.csv,,,,,,,
+HR019,Haryana,Karnal,HSPCB,"Sector 12, Karnal ",stations_info.csv,,,,,,,
+HR020,Haryana,Sirsa,HSPCB,"F Block, Sirsa ",stations_info.csv,29.53489,75.02898,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR021,Haryana,Hisar,HSPCB,"Urban Estate II, Hisar ",stations_info.csv,29.15394,75.72294,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR022,Haryana,Narnaul,HSPCB,"Shastri Nagar, Narnaul ",stations_info.csv,28.04444,76.10833,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR023,Haryana,Kaithal,HSPCB,"Rishi Nagar, Kaithal ",stations_info.csv,29.80153,76.39959,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR024,Haryana,Palwal,HSPCB,"Shyam Nagar, Palwal ",stations_info.csv,,,,,,,
+HR025,Haryana,Faridabad,HSPCB,"Sector 11, Faridabad ",stations_info.csv,28.41124,77.31316,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR026,Haryana,Faridabad,HSPCB,"New Industrial Town, Faridabad ",stations_info.csv,28.41124,77.31316,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR027,Haryana,Gurugram,HSPCB,"Teri Gram, Gurugram ",stations_info.csv,28.4601,77.02635,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR028,Haryana,Gurugram,HSPCB,"Sector 51, Gurugram ",stations_info.csv,28.4601,77.02635,Verified City Match,City-Level,,,Open-Meteo Geocoding
+HR029,Haryana,Charkhi Dadri,HSPCB,"Mini Secretariat, Charkhi Dadri ",stations_info.csv,,,,,,,
+HR030,Haryana,Faridabad,HSPCB,"Sector 30, Faridabad ",stations_info.csv,28.41124,77.31316,Verified City Match,City-Level,,,Open-Meteo Geocoding
+JH001,Jharkhand,Jorapokhar,JSPCB,"Tata Stadium, Jorapokhar ",stations_info.csv,22.41141,85.76497,Verified City Match,City-Level,,,Open-Meteo Geocoding
+JH002,Jharkhand,Dhanbad,JSPCB,"Sardar Patel Nagar, Dhanbad ",stations_info.csv,23.79759,86.42992,Verified City Match,City-Level,,,Open-Meteo Geocoding
+JK001,Jammu_and_Kashmir,Srinagar,JKSPCB,"Rajbagh, Srinagar ",stations_info.csv,34.08565,74.80555,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA001,Karnataka,Bengaluru,CPCB,"BTM Layout, Bengaluru ",stations_info.csv,12.97194,77.59369,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA002,Karnataka,Bengaluru,CPCB,"BWSSB Kadabesanahalli, Bengaluru ",stations_info.csv,12.97194,77.59369,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA003,Karnataka,Bengaluru,CPCB,"Peenya, Bengaluru ",stations_info.csv,12.97194,77.59369,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA004,Karnataka,Hubballi,KSPCB,"Deshpande Nagar, Hubballi ",stations_info.csv,15.34776,75.13378,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA005,Karnataka,Bengaluru,KSPCB,"City Railway Station, Bengaluru ",stations_info.csv,12.97194,77.59369,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA006,Karnataka,Bengaluru,KSPCB,"Sanegurava Halli, Bengaluru ",stations_info.csv,12.97194,77.59369,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA007,Karnataka,Bengaluru,KSPCB,"Silk Board, Bengaluru ",stations_info.csv,12.97194,77.59369,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA008,Karnataka,Bengaluru,KSPCB,"Hebbal, Bengaluru ",stations_info.csv,12.97194,77.59369,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA009,Karnataka,Kolar,KSPCB,"Tamaka Ind. Area, Kolar ",stations_info.csv,,,,,,,
+KA010,Karnataka,Bengaluru,KSPCB,"Bapuji Nagar, Bengaluru ",stations_info.csv,12.97194,77.59369,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA011,Karnataka,Chikkaballapur,KSPCB,"Chikkaballapur Rural, Chikkaballapur ",stations_info.csv,13.4288,77.7314,Station Location Match,Monitoring-site reference,Scientific study of Indian monitoring stations,Chikkaballapur Rural monitoring location,Scientific study of Indian monitoring stations
+KA012,Karnataka,Bengaluru,KSPCB,"Jayanagar 5th Block, Bengaluru ",stations_info.csv,12.97194,77.59369,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA013,Karnataka,Kalaburagi,KSPCB,"Lal Bahadur Shastri Nagar, Kalaburagi ",stations_info.csv,17.33583,76.83757,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA014,Karnataka,Bengaluru,KSPCB,"Hombegowda Nagar, Bengaluru ",stations_info.csv,12.97194,77.59369,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA015,Karnataka,Mysuru,KSPCB,"Hebbal 1st Stage, Mysuru ",stations_info.csv,12.29791,76.63925,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA016,Karnataka,Chamarajanagar,KSPCB,"Urban, Chamarajanagar ",stations_info.csv,,,,,,,
+KA017,Karnataka,Ramanagara,KSPCB,"Vijay Nagar, Ramanagara ",stations_info.csv,12.733409,77.298051,Station Location Match,Monitoring-site reference,KSPCB station coordinate dataset,Vijay Nagar monitoring location,KSPCB station coordinate dataset
+KA018,Karnataka,Yadgir,KSPCB,"Collector Office, Yadgir ",stations_info.csv,16.77007,77.13755,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA019,Karnataka,Chikkamagaluru,KSPCB,"Kalyana Nagara, Chikkamagaluru ",stations_info.csv,13.32231,75.774,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA020,Karnataka,Shivamogga,KSPCB,"Vinoba Nagara, Shivamogga ",stations_info.csv,13.93157,75.56791,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA021,Karnataka,Vijayapura,KSPCB,"Ibrahimpur, Vijayapura ",stations_info.csv,13.29724,77.80184,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA022,Karnataka,Bagalkot,KSPCB,"Vidayagiri, Bagalkot ",stations_info.csv,16.18673,75.69614,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA023,Karnataka,Madikeri,KSPCB,"Stuart Hill, Madikeri ",stations_info.csv,12.42602,75.7382,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA024,Karnataka,Koppal,KSPCB,"Diwator Nagar, Koppal ",stations_info.csv,,,,,,,
+KA025,Karnataka,Raichur,KSPCB,"Haji Colony, Raichur ",stations_info.csv,,,,,,,
+KA026,Karnataka,Mangalore,KSPCB,"Kadri, Mangalore ",stations_info.csv,,,,,,,
+KA027,Karnataka,Bidar,KSPCB,"Naubad, Bidar ",stations_info.csv,17.90802,77.51524,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA028,Karnataka,Gadag,KSPCB,"Panchal Nagar, Gadag ",stations_info.csv,15.42977,75.62971,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA029,Karnataka,Davanagere,KSPCB,"Devaraj Urs Badavane, Davanagere ",stations_info.csv,,,,,,,
+KA030,Karnataka,Udupi,KSPCB,"Brahmagiri, Udupi ",stations_info.csv,13.33467,74.74617,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA031,Karnataka,Hassan,KSPCB,"B.Katihalli, Hassan ",stations_info.csv,13.00715,76.0962,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA032,Karnataka,Haveri,KSPCB,"Ashwini Nagar, Haveri ",stations_info.csv,,,,,,,
+KA033,Karnataka,Belgaum,KSPCB,"Ramteerth Nagar, Belgaum ",stations_info.csv,,,,,,,
+KA034,Karnataka,Dharwad,KSPCB,"Kalabhavan, Dharwad ",stations_info.csv,15.46005,75.00778,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA035,Karnataka,Tumakuru,KSPCB,"Thimmalapura, Tumakuru ",stations_info.csv,13.34136,77.1022,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA036,Karnataka,Bengaluru,KSPCB,"RVCE Mailasandra, Bengaluru ",stations_info.csv,12.97194,77.59369,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA037,Karnataka,Kalaburagi,KSPCB,"Mahatma Basaveswar Colony, Kalaburgi ",stations_info.csv,17.33583,76.83757,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA038,Karnataka,Hubballi,KSPCB,"Lingaraj Nagar, Hubballi ",stations_info.csv,15.34776,75.13378,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KA039,Karnataka,Bengaluru,KSPCB,"Shivapura_Peenya, Bengaluru ",stations_info.csv,12.97194,77.59369,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KL001,Kerala,Thiruvananthapuram,Kerala PCB,"Plammoodu, Thiruvananthapuram ",stations_info.csv,8.4855,76.94924,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KL002,Kerala,Eloor,Kerala PCB,"Udyogamandal, Eloor ",stations_info.csv,10.073232,76.302765,Station Location Match,Monitoring-site reference,Air-quality station coordinate dataset,"Udyogamandal, Kerala PCB",Air-quality station coordinate dataset
+KL003,Kerala,Kochi,Kerala PCB,"Vyttila, Kochi ",stations_info.csv,9.93988,76.26022,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KL004,Kerala,Kozhikode,Kerala PCB,"Palayam, Kozhikode ",stations_info.csv,11.24802,75.7804,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KL005,Kerala,Ernakulam,Kerala PCB,"Kacheripady, Ernakulam ",stations_info.csv,,,,,,,
+KL006,Kerala,Thiruvananthapuram,Kerala PCB,"Kariavattom, Thiruvananthapuram ",stations_info.csv,8.4855,76.94924,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KL007,Kerala,Kollam,Kerala PCB,"Polayathode, Kollam ",stations_info.csv,,,,,,,
+KL008,Kerala,Kannur,Kerala PCB,"Thavakkara, Kannur ",stations_info.csv,11.86752,75.35763,Verified City Match,City-Level,,,Open-Meteo Geocoding
+KL009,Kerala,Thrissur,Kerala PCB,"Corporation Ground, Thrissur ",stations_info.csv,10.51667,76.21667,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH001,Maharashtra,Pune,MPCB,"Karve Road, Pune ",stations_info.csv,18.51957,73.85535,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH002,Maharashtra,Mumbai,MPCB,"Bandra, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH003,Maharashtra,Navi Mumbai,MPCB,"Airoli, Navi Mumbai ",stations_info.csv,19.03681,73.01582,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH004,Maharashtra,Chandrapur,MPCB,"Chauhan Colony, Chandrapur ",stations_info.csv,19.95076,79.29523,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH005,Maharashtra,Solapur,MPCB,"Solapur, Solapur ",stations_info.csv,17.67152,75.91044,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH006,Maharashtra,Nagpur,MPCB,"Opp GPO Civil Lines, Nagpur ",stations_info.csv,21.14631,79.08491,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH007,Maharashtra,Chandrapur,MPCB,"MIDC Khutala, Chandrapur ",stations_info.csv,19.95076,79.29523,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH008,Maharashtra,Nashik,MPCB,"Gangapur Road, Nashik ",stations_info.csv,19.99727,73.79096,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH009,Maharashtra,Thane,MPCB,"Pimpleshwar Mandir, Thane ",stations_info.csv,19.19704,72.96355,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH010,Maharashtra,Aurangabad,MPCB,"More Chowk Waluj, Aurangabad ",stations_info.csv,19.87757,75.34226,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH011,Maharashtra,Navi Mumbai,MPCB,"Nerul, Navi Mumbai ",stations_info.csv,19.03681,73.01582,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH012,Maharashtra,Kalyan,MPCB,"Khadakpada, Kalyan ",stations_info.csv,,,,,,,
+MH013,Maharashtra,Mumbai,MPCB,"Colaba, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH014,Maharashtra,Mumbai,MPCB,"Worli, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH015,Maharashtra,Mumbai,MPCB,"Sion, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH016,Maharashtra,Mumbai,MPCB,"Vile Parle West, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH017,Maharashtra,Mumbai,MPCB,"Borivali East, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH018,Maharashtra,Mumbai,MPCB,"Chhatrapati Shivaji Intl. Airport (T2), Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH019,Maharashtra,Mumbai,MPCB,"Kurla, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH020,Maharashtra,Mumbai,MPCB,"Vasai West, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH021,Maharashtra,Mumbai,MPCB,"Powai, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH022,Maharashtra,Mumbai,IITM,"Navy Nagar Colaba, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH023,Maharashtra,Mumbai,IITM,"Malad West, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH024,Maharashtra,Pune,IITM,"Revenue Colony Shivajinagar, Pune ",stations_info.csv,18.51957,73.85535,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH025,Maharashtra,Mumbai,IITM,"Chakala Andheri East, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH026,Maharashtra,Mumbai,IITM,"Bandra Kurla Complex, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH027,Maharashtra,Pune,IITM,"Mhada Colony, Pune ",stations_info.csv,18.51957,73.85535,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH028,Maharashtra,Pune,IITM,"Transport Nagar Nigdi, Pune ",stations_info.csv,18.51957,73.85535,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH029,Maharashtra,Mumbai,IITM,"Mazgaon, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH030,Maharashtra,Pune,IITM,"Bhosari, Pune ",stations_info.csv,18.51957,73.85535,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH031,Maharashtra,Pune,IITM,"Alandi, Pune ",stations_info.csv,18.51957,73.85535,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH032,Maharashtra,Navi Mumbai,IITM,"Sector 19A Nerul, Navi Mumbai ",stations_info.csv,19.03681,73.01582,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH033,Maharashtra,Mumbai,IITM,"Deonar, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH034,Maharashtra,Mumbai,IITM,"Borivali East, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH035,Maharashtra,Mumbai,IITM,"Khindipada Bhandup West, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH036,Maharashtra,Mumbai,MPCB,"Kandivali East, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH037,Maharashtra,Mumbai,MPCB,"Mulund West, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH038,Maharashtra,Pune,IITM,"MIT Kothrud, Pune ",stations_info.csv,18.51957,73.85535,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH039,Maharashtra,Mumbai,IITM,"Siddharth Nagar Worli, Mumbai ",stations_info.csv,19.07283,72.88261,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH040,Maharashtra,Pune,IITM,"Hadapsar, Pune ",stations_info.csv,18.51957,73.85535,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MH041,Maharashtra,Navi Mumbai,MPCB,"Mahape, Navi Mumbai ",stations_info.csv,19.03681,73.01582,Verified City Match,City-Level,,,Open-Meteo Geocoding
+ML001,Meghalaya,Shillong,Meghalaya PCB,"Lumpyngngad, Shillong ",stations_info.csv,25.56892,91.88313,Verified City Match,City-Level,,,Open-Meteo Geocoding
+ML002,Meghalaya,Shillong,Meghalaya PCB,"JN Stadium, Shillong ",stations_info.csv,25.56892,91.88313,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MN001,Manipur,Imphal,Manipur PCB,"Manipur University, Imphal ",stations_info.csv,24.80805,93.9442,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MN002,Manipur,Imphal,Manipur PCB,"DM College of Science, Imphal ",stations_info.csv,24.80805,93.9442,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP001,Madhya_Pradesh,Ujjain,MPPCB,"Mahakaleshwar Temple, Ujjain ",stations_info.csv,23.18239,75.77643,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP002,Madhya_Pradesh,Dewas,MPPCB,"Bhopal Chauraha, Dewas ",stations_info.csv,22.96585,76.05526,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP003,Madhya_Pradesh,Pithampur,MPPCB,"Sector 2 Industrial Area, Pithampur ",stations_info.csv,,,,,,,
+MP004,Madhya_Pradesh,Singrauli,MPPCB,"Suryakiran Bhawan NCL, Singrauli ",stations_info.csv,24.19973,82.67535,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP005,Madhya_Pradesh,Mandideep,MPPCB,"Sector D Industrial Area, Mandideep ",stations_info.csv,23.08166,77.53328,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP006,Madhya_Pradesh,Satna,Birla Cement,"Bandhavgar Colony, Satna ",stations_info.csv,,,,,,,
+MP007,Madhya_Pradesh,Ratlam,IPCA Lab,"Shasthri Nagar, Ratlam ",stations_info.csv,23.38206,75.02484,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP008,Madhya_Pradesh,Damoh,MPPCB,"Shrivastav Colony, Damoh ",stations_info.csv,,,,,,,
+MP009,Madhya_Pradesh,Maihar,KJS Cements,"Sahilara, Maihar ",stations_info.csv,24.26594,80.76063,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP010,Madhya_Pradesh,Katni,MPPCB,"Gole Bazar, Katni ",stations_info.csv,,,,,,,
+MP011,Madhya_Pradesh,Indore,MPPCB,"Chhoti Gwaltoli, Indore ",stations_info.csv,22.71792,75.8333,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP012,Madhya_Pradesh,Bhopal,MPPCB,"T T Nagar, Bhopal ",stations_info.csv,23.25469,77.40289,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP013,Madhya_Pradesh,Jabalpur,MPPCB,"Marhatal, Jabalpur ",stations_info.csv,,,,,,,
+MP014,Madhya_Pradesh,Sagar,MPPCB,"Deen Dayal Nagar, Sagar ",stations_info.csv,,,,,,,
+MP015,Madhya_Pradesh,Gwalior,MPPCB,"City Center, Gwalior ",stations_info.csv,26.22983,78.17337,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP016,Madhya_Pradesh,Gwalior,Mondelez Ind. Food,"Phool Bagh, Gwalior ",stations_info.csv,26.22983,78.17337,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP017,Madhya_Pradesh,Bhopal,MPPCB,"Paryavaran Parisar, Bhopal ",stations_info.csv,23.25469,77.40289,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP018,Madhya_Pradesh,Gwalior,MPPCB,"Maharaj Bada, Gwalior ",stations_info.csv,26.22983,78.17337,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP019,Madhya_Pradesh,Sagar,MPPCB,"Civil Lines, Sagar ",stations_info.csv,,,,,,,
+MP020,Madhya_Pradesh,Gwalior,MPPCB,"Deen Dayal Nagar, Gwalior ",stations_info.csv,26.22983,78.17337,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP021,Madhya_Pradesh,Bhopal,MPPCB,"Idgah Hills, Bhopal ",stations_info.csv,23.25469,77.40289,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MP022,Madhya_Pradesh,Indore,Glenmark,"Vijay Nagar Scheme 78, Indore ",stations_info.csv,22.71792,75.8333,Verified City Match,City-Level,,,Open-Meteo Geocoding
+MZ001,Mizoram,Aizawl,Mizoram PCB,"Sikulpuikawn, Aizawl ",stations_info.csv,23.72894,92.71791,Verified City Match,City-Level,,,Open-Meteo Geocoding
+NL001,Nagaland,Kohima,NPCB,"PWD Juction, Kohima ",stations_info.csv,25.67467,94.11099,Verified City Match,City-Level,,,Open-Meteo Geocoding
+OR001,Odisha,Brajrajnagar,OSPCB,"GM Office, Brajrajnagar ",stations_info.csv,,,,,,,
+OR002,Odisha,Talcher,OSPCB,"Talcher Coalfields,Talcher ",stations_info.csv,,,,,,,
+OR003,Odisha,Suakati,OSPCB,"OMC Colony, Suakati ",stations_info.csv,,,,,,,
+OR004,Odisha,Nayagarh,OSPCB,"Dabuna, Nayagarh ",stations_info.csv,,,,,,,
+OR005,Odisha,Baripada,OSPCB,"Meher Colony, Baripada ",stations_info.csv,,,,,,,
+OR006,Odisha,Bileipada,OSPCB,"Tata Township, Bileipada ",stations_info.csv,22.06156703,85.47409613,Station Location Match,Monitoring-site reference,OSPCB station coordinate dataset,"Tata Township, Joda, Keonjhar",OSPCB station coordinate dataset
+OR007,Odisha,Tensa,OSPCB,"Barsua Iron Ore Mines, Tensa ",stations_info.csv,21.87279,85.17127,Verified City Match,City-Level,,,Open-Meteo Geocoding
+OR008,Odisha,Rairangpur,OSPCB,"Divisional Forest Office, Rairangpur ",stations_info.csv,22.26675,86.17385,Verified City Match,City-Level,,,Open-Meteo Geocoding
+OR009,Odisha,Keonjhar,OSPCB,"Jagamohanpur, Keonjhar ",stations_info.csv,,,,,,,
+OR010,Odisha,Rourkela,OSPCB,"Sector 2, Rourkela ",stations_info.csv,22.22496,84.86414,Verified City Match,City-Level,,,Open-Meteo Geocoding
+OR011,Odisha,Rourkela,OSPCB,"Fertilizer Township, Rourkela ",stations_info.csv,22.22496,84.86414,Verified City Match,City-Level,,,Open-Meteo Geocoding
+OR012,Odisha,Rourkela,OSPCB,"Raghunathpali, Rourkela ",stations_info.csv,22.22496,84.86414,Verified City Match,City-Level,,,Open-Meteo Geocoding
+PB001,Punjab,Amritsar,PPCB,"Golden Temple, Amritsar ",stations_info.csv,31.62234,74.87534,Verified City Match,City-Level,,,Open-Meteo Geocoding
+PB002,Punjab,Mandi Gobindgarh,PPCB,"RIMT University, Mandi Gobindgarh ",stations_info.csv,,,,,,,
+PB003,Punjab,Ludhiana,PPCB,"Punjab Agricultural University, Ludhiana ",stations_info.csv,30.91204,75.85379,Verified City Match,City-Level,,,Open-Meteo Geocoding
+PB004,Punjab,Jalandhar,PPCB,"Civil Line, Jalandhar ",stations_info.csv,31.32556,75.57917,Verified City Match,City-Level,,,Open-Meteo Geocoding
+PB005,Punjab,Patiala,PPCB,"Model Town, Patiala ",stations_info.csv,,,,,,,
+PB006,Punjab,Khanna,PPCB,"Kalal Majra, Khanna ",stations_info.csv,30.70547,76.22196,Verified City Match,City-Level,,,Open-Meteo Geocoding
+PB007,Punjab,Rupnagar,Ambuja Cements,"Ratanpura, Rupnagar ",stations_info.csv,,,,,,,
+PB008,Punjab,Bathinda,PPCB,"Hardev Nagar, Bathinda ",stations_info.csv,30.20747,74.93893,Verified City Match,City-Level,,,Open-Meteo Geocoding
+PY001,Puducherry,Puducherry,PPCC,"Jawahar Nagar, Puducherry ",stations_info.csv,11.93381,79.82979,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ001,Rajasthan,Jodhpur,RSPCB,"Collectorate, Jodhpur ",stations_info.csv,,,,,,,
+RJ002,Rajasthan,Jaipur,RSPCB,"Adarsh Nagar, Jaipur ",stations_info.csv,26.91962,75.78781,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ003,Rajasthan,Jaipur,RSPCB,"Police Commissionerate, Jaipur ",stations_info.csv,26.91962,75.78781,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ004,Rajasthan,Bhiwadi,RSPCB,"RIICO Ind. Area III, Bhiwadi ",stations_info.csv,28.21024,76.86056,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ005,Rajasthan,Pali,RSPCB,"Indira Colony Vistar, Pali ",stations_info.csv,,,,,,,
+RJ006,Rajasthan,Alwar,RSPCB,"Moti Doongri, Alwar ",stations_info.csv,27.56246,76.625,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ007,Rajasthan,Ajmer,RSPCB,"Civil Lines,  Ajmer ",stations_info.csv,26.4521,74.63867,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ008,Rajasthan,Kota,RSPCB,"Shrinath Puram, Kota ",stations_info.csv,25.18254,75.83907,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ009,Rajasthan,Jaipur,RSPCB,"Shastri Nagar, Jaipur ",stations_info.csv,26.91962,75.78781,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ010,Rajasthan,Udaipur,RSPCB,"Ashok Nagar, Udaipur ",stations_info.csv,,,,,,,
+RJ011,Rajasthan,Jaisalmer,RSPCB,"Sadar Bazar, Jaisalmer ",stations_info.csv,26.91763,70.90387,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ012,Rajasthan,Dausa,RSPCB,"Khatikan Mohalla, Dausa ",stations_info.csv,26.89,76.33584,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ013,Rajasthan,Banswara,RSPCB,"Rati Talai, Banswara ",stations_info.csv,,,,,,,
+RJ014,Rajasthan,Jodhpur,RSPCB,"Samrat Ashok Udhyan, Jodhpur ",stations_info.csv,,,,,,,
+RJ015,Rajasthan,Hanumangarh,RSPCB,"Housing Board, Hanumangarh ",stations_info.csv,,,,,,,
+RJ016,Rajasthan,Sirohi,RSPCB,"Vedhaynath Colony, Sirohi ",stations_info.csv,,,,,,,
+RJ017,Rajasthan,Kota,RSPCB,"Dhanmandi, Kota ",stations_info.csv,25.18254,75.83907,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ018,Rajasthan,Bikaner,RSPCB,"MM Ground, Bikaner ",stations_info.csv,28.01762,73.31495,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ019,Rajasthan,Kota,RSPCB,"Nayapura, Kota ",stations_info.csv,25.18254,75.83907,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ020,Rajasthan,Barmer,RSPCB,"Railway Colony, Barmer ",stations_info.csv,,,,,,,
+RJ021,Rajasthan,Bharatpur,RSPCB,"Krishna Nagar, Bharatpur ",stations_info.csv,,,,,,,
+RJ022,Rajasthan,Churu,RSPCB,"Subash Chowk, Churu ",stations_info.csv,,,,,,,
+RJ023,Rajasthan,Dholpur,RSPCB,"Raja Ganj, Dholpur ",stations_info.csv,,,,,,,
+RJ024,Rajasthan,Sawai Madhopur,RSPCB,"Sahu Nagar, Sawai Madhopur ",stations_info.csv,26.02301,76.34408,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ025,Rajasthan,Chittorgarh,RSPCB,"Shastri Nagar, Chittorgarh ",stations_info.csv,24.88963,74.62403,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ026,Rajasthan,Jhunjhunu,RSPCB,"Indra Nagar, Jhunjhunu ",stations_info.csv,,,,,,,
+RJ027,Rajasthan,Jaipur,RSPCB,"Sector 2 Murlipura, Jaipur ",stations_info.csv,26.91962,75.78781,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ028,Rajasthan,Jodhpur,RSPCB,"Jhalamand, Jodhpur ",stations_info.csv,,,,,,,
+RJ029,Rajasthan,Pratapgarh,RSPCB,"Pragati Nagar, Pratapgarh ",stations_info.csv,,,,,,,
+RJ030,Rajasthan,Jaipur,RSPCB,"Mansarovar Sector 12, Jaipur ",stations_info.csv,26.91962,75.78781,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ031,Rajasthan,Jhalawar,RSPCB,"Rajlaxmi Nagar, Jhalawar ",stations_info.csv,,,,,,,
+RJ032,Rajasthan,Karauli,RSPCB,"Satyawati Vihar, Karauli ",stations_info.csv,26.49831,77.02755,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ033,Rajasthan,Sri Ganganagar,RSPCB,"Old City, Sri Ganganagar ",stations_info.csv,29.92009,73.87496,Verified City Match,City-Level,,,Open-Meteo Geocoding
+RJ034,Rajasthan,Sikar,RSPCB,"Radhakishan Pura, Sikar ",stations_info.csv,,,,,,,
+RJ035,Rajasthan,Rajsamand,RSPCB,"Dhoinda, Rajsamand ",stations_info.csv,,,,,,,
+SK001,Sikkim,Gangtok,SSPCB,"Zero Point GICI, Gangtok ",stations_info.csv,27.32574,88.61216,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG001,Telangana,Hyderabad,TSPCB,"Sanathnagar, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG002,Telangana,Hyderabad,TSPCB,"Zoo Park, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG003,Telangana,Hyderabad,TSPCB,"IDA Pashamylaram, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG004,Telangana,Hyderabad,TSPCB,"Bollaram Industrial Area, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG005,Telangana,Hyderabad,TSPCB,"ICRISAT Patancheru, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG006,Telangana,Hyderabad,TSPCB,"Central University, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG007,Telangana,Hyderabad,TSPCB,"ECIL Kapra, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG008,Telangana,Hyderabad,TSPCB,"Nacharam_TSIIC IALA, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG009,Telangana,Hyderabad,TSPCB,"Kompally Municipal Office, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG010,Telangana,Hyderabad,TSPCB,"IITH Kandi, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG011,Telangana,Hyderabad,TSPCB,"New Malakpet, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG012,Telangana,Hyderabad,TSPCB,"Somajiguda, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG013,Telangana,Hyderabad,TSPCB,"Kokapet, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TG014,Telangana,Hyderabad,TSPCB,"Ramachandrapuram, Hyderabad ",stations_info.csv,17.38405,78.45636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN001,Tamil_Nadu,Chennai,CPCB,"Alandur Bus Depot, Chennai ",stations_info.csv,13.08784,80.27847,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN002,Tamil_Nadu,Chennai,CPCB,"Manali, Chennai ",stations_info.csv,13.08784,80.27847,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN003,Tamil_Nadu,Chennai,CPCB,"Velachery Res. Area, Chennai ",stations_info.csv,13.08784,80.27847,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN004,Tamil_Nadu,Chennai,TNPCB,"Manali Village, Chennai ",stations_info.csv,13.08784,80.27847,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN005,Tamil_Nadu,Coimbatore,TNPCB,"SIDCO Kurichi, Coimbatore ",stations_info.csv,11.00555,76.96612,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN006,Tamil_Nadu,Chennai,TNPCB,"Arumbakkam, Chennai ",stations_info.csv,13.08784,80.27847,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN007,Tamil_Nadu,Thoothukudi,TNPCB,"Meelavittan, Thoothukudi ",stations_info.csv,8.76735,78.13425,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN008,Tamil_Nadu,Chennai,TNPCB,"Royapuram, Chennai ",stations_info.csv,13.08784,80.27847,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN009,Tamil_Nadu,Chennai,TNPCB,"Kodungaiyur, Chennai ",stations_info.csv,13.08784,80.27847,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN010,Tamil_Nadu,Chennai,TNPCB,"Perungudi, Chennai ",stations_info.csv,13.08784,80.27847,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN011,Tamil_Nadu,Gummidipoondi,TNPCB,"Anthoni Pillai Nagar, Gummidipoondi ",stations_info.csv,,,,,,,
+TN012,Tamil_Nadu,Hosur,TNPCB,"SIPCOT Phase 1, Hosur ",stations_info.csv,,,,,,,
+TN013,Tamil_Nadu,Tirupur,TNPCB,"Kumaran College, Tirupur ",stations_info.csv,11.11541,77.35456,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN014,Tamil_Nadu,Chengalpattu,TNPCB,"Crescent University, Chengalpattu ",stations_info.csv,12.69184,79.97661,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN015,Tamil_Nadu,Chennai,TNPCB,"Gandhi Nagar_Ennore, Chennai ",stations_info.csv,13.08784,80.27847,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN016,Tamil_Nadu,Vellore,TNPCB,"Vasanthapuram, Vellore ",stations_info.csv,12.9184,79.13255,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN017,Tamil_Nadu,Salem,TNPCB,"Sona College of Technology, Salem ",stations_info.csv,11.65376,78.15538,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN018,Tamil_Nadu,Ramanathapuram,TNPCB,"Chalai Bazaar, Ramanathapuram ",stations_info.csv,9.37158,78.83077,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN019,Tamil_Nadu,Dindigul,TNPCB,"Mendonsa Colony, Dindigul ",stations_info.csv,10.36896,77.98036,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN020,Tamil_Nadu,Coimbatore,TNPCB,"PSG College of Arts and Science, Coimbatore ",stations_info.csv,11.00555,76.96612,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN021,Tamil_Nadu,Ooty,TNPCB,"Bombay Castel, Ooty ",stations_info.csv,,,,,,,
+TN022,Tamil_Nadu,Kanchipuram,TNPCB,"Kilambi, Kanchipuram ",stations_info.csv,12.83515,79.70006,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN023,Tamil_Nadu,Ariyalur,TNPCB,"Keelapalur, Ariyalur ",stations_info.csv,,,,,,,
+TN024,Tamil_Nadu,Cuddalore,TNPCB,"Kudikadu, Cuddalore ",stations_info.csv,11.75617,79.76693,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN025,Tamil_Nadu,Cuddalore,TNPCB,"Semmandalam, Cuddalore ",stations_info.csv,11.75617,79.76693,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TN026,Tamil_Nadu,Palkalaiperur,TNPCB,"Bharathidasan University, Palkalaiperur ",stations_info.csv,10.67522,78.74307,Campus-Level Match,Campus reference,OpenStreetMap / Bharathidasan University location,University campus reference; exact monitor position not independently confirmed,OpenStreetMap / Bharathidasan University location
+TR001,Tripura,Agartala,Tripura SPCB,"Kunjaban, Agartala ",stations_info.csv,23.83605,91.27939,Verified City Match,City-Level,,,Open-Meteo Geocoding
+TR002,Tripura,Agartala,Tripura SPCB,"Bardowali, Agartala ",stations_info.csv,23.83605,91.27939,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UK001,Uttarakhand,Dehradun,UKPCB,"Doon University, Dehradun ",stations_info.csv,30.32443,78.03392,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UK002,Uttarakhand,Kashipur,UKPCB,"Govt. Girls Inter College, Kashipur ",stations_info.csv,29.21399,78.95693,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UK003,Uttarakhand,Rishikesh,UKPCB,"Shivaji Nagar, Rishikesh ",stations_info.csv,30.10778,78.29255,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP001,Uttar_Pradesh,Lucknow,CPCB,"Talkatora District Industries Center, Lucknow ",stations_info.csv,26.83928,80.92313,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP002,Uttar_Pradesh,Lucknow,CPCB,"Kendriya Vidyalaya, Lucknow ",stations_info.csv,26.83928,80.92313,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP003,Uttar_Pradesh,Varanasi,UPPCB,"Ardhali Bazar, Varanasi ",stations_info.csv,25.31668,83.01041,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP004,Uttar_Pradesh,Agra,UPPCB,"Sanjay Palace, Agra ",stations_info.csv,,,,,,,
+UP005,Uttar_Pradesh,Kanpur,UPPCB,"Nehru Nagar, Kanpur ",stations_info.csv,26.46523,80.34975,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP006,Uttar_Pradesh,Lucknow,CPCB,"Lalbagh, Lucknow ",stations_info.csv,26.83928,80.92313,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP007,Uttar_Pradesh,Noida,IMD,"Sector   62, Noida ",stations_info.csv,28.58,77.33,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP008,Uttar_Pradesh,Noida,UPPCB,"Sector   125, Noida ",stations_info.csv,28.58,77.33,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP009,Uttar_Pradesh,Ghaziabad,UPPCB,"Vasundhara, Ghaziabad ",stations_info.csv,28.66535,77.43915,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP010,Uttar_Pradesh,Moradabad,UPPCB,"Lajpat Nagar, Moradabad ",stations_info.csv,,,,,,,
+UP011,Uttar_Pradesh,Lucknow,UPPCB,"Nishant Ganj, Lucknow ",stations_info.csv,26.83928,80.92313,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP012,Uttar_Pradesh,Greater Noida,UPPCB,"Knowledge Park   III, Greater Noida ",stations_info.csv,28.49615,77.53601,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP013,Uttar_Pradesh,Bulandshahr,UPPCB,"Yamunapuram, Bulandshahr ",stations_info.csv,28.40392,77.85773,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP014,Uttar_Pradesh,Muzaffarnagar,UPPCB,"New Mandi, Muzaffarnagar ",stations_info.csv,,,,,,,
+UP015,Uttar_Pradesh,Baghpat,UPPCB,"New Collectorate, Baghpat ",stations_info.csv,,,,,,,
+UP016,Uttar_Pradesh,Hapur,UPPCB,"Anand Vihar, Hapur ",stations_info.csv,,,,,,,
+UP017,Uttar_Pradesh,Ghaziabad,UPPCB,"Sanjay Nagar, Ghaziabad ",stations_info.csv,28.66535,77.43915,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP018,Uttar_Pradesh,Ghaziabad,UPPCB,"Indirapuram, Ghaziabad ",stations_info.csv,28.66535,77.43915,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP019,Uttar_Pradesh,Ghaziabad,UPPCB,"Loni, Ghaziabad ",stations_info.csv,28.66535,77.43915,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP020,Uttar_Pradesh,Greater Noida,UPPCB,"Knowledge Park   V, Greater Noida ",stations_info.csv,28.49615,77.53601,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP021,Uttar_Pradesh,Noida,UPPCB,"Sector 1, Noida ",stations_info.csv,28.58,77.33,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP022,Uttar_Pradesh,Noida,UPPCB,"Sector 116, Noida ",stations_info.csv,28.58,77.33,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP023,Uttar_Pradesh,Meerut,UPPCB,"Jai Bhim Nagar, Meerut ",stations_info.csv,28.98002,77.70636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP024,Uttar_Pradesh,Lucknow,UPPCB,"Gomti Nagar, Lucknow ",stations_info.csv,26.83928,80.92313,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP025,Uttar_Pradesh,Meerut,UPPCB,"Ganga Nagar, Meerut ",stations_info.csv,28.98002,77.70636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP026,Uttar_Pradesh,Meerut,UPPCB,"Pallavpuram Phase 2, Meerut ",stations_info.csv,28.98002,77.70636,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP027,Uttar_Pradesh,Kanpur,IITK,"IITK, Kanpur ",stations_info.csv,26.46523,80.34975,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP028,Uttar_Pradesh,Agra,UPPCB,"Shastripuram, Agra ",stations_info.csv,,,,,,,
+UP029,Uttar_Pradesh,Varanasi,UPPCB,"Bhelupur, Varanasi ",stations_info.csv,25.31668,83.01041,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP030,Uttar_Pradesh,Agra,UPPCB,"Sector 3B Avas Vikas Colony, Agra ",stations_info.csv,,,,,,,
+UP031,Uttar_Pradesh,Varanasi,UPPCB,"IESD Banaras Hindu University, Varanasi ",stations_info.csv,25.31668,83.01041,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP032,Uttar_Pradesh,Gorakhpur,UPPCB,"Madan Mohan Malaviya University of Technology, Gorakhpur ",stations_info.csv,,,,,,,
+UP033,Uttar_Pradesh,Prayagraj,UPPCB,"Motilal Nehru NIT, Prayagraj ",stations_info.csv,25.44478,81.84322,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP034,Uttar_Pradesh,Agra,UPPCB,"Manoharpur, Agra ",stations_info.csv,,,,,,,
+UP035,Uttar_Pradesh,Lucknow,UPPCB,"B R Ambedkar University, Lucknow ",stations_info.csv,26.83928,80.92313,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP036,Uttar_Pradesh,Prayagraj,UPPCB,"Jhunsi, Prayagraj ",stations_info.csv,25.44478,81.84322,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP037,Uttar_Pradesh,Firozabad,UPPCB,"Nagla Bhau, Firozabad ",stations_info.csv,27.15092,78.39781,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP038,Uttar_Pradesh,Prayagraj,UPPCB,"Nagar Nigam, Prayagraj ",stations_info.csv,25.44478,81.84322,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP039,Uttar_Pradesh,Lucknow,UPPCB,"Kukrail Picnic Spot 1, Lucknow ",stations_info.csv,26.83928,80.92313,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP040,Uttar_Pradesh,Kanpur,UPPCB,"NSI Kalyanpur, Kanpur ",stations_info.csv,26.46523,80.34975,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP041,Uttar_Pradesh,Varanasi,UPPCB,"Maldahiya, Varanasi ",stations_info.csv,25.31668,83.01041,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP042,Uttar_Pradesh,Agra,UPPCB,"Rohta, Agra ",stations_info.csv,,,,,,,
+UP043,Uttar_Pradesh,Vrindavan,UPPCB,"Omex Eternity, Vrindavan ",stations_info.csv,,,,,,,
+UP044,Uttar_Pradesh,Kanpur,UPPCB,"FTI Kidwai Nagar, Kanpur ",stations_info.csv,26.46523,80.34975,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP045,Uttar_Pradesh,Agra,UPPCB,"Shahjahan Garden, Agra ",stations_info.csv,,,,,,,
+UP046,Uttar_Pradesh,Moradabad,UPPCB,"Employment Office, Moradabad ",stations_info.csv,,,,,,,
+UP047,Uttar_Pradesh,Moradabad,UPPCB,"Buddhi Vihar, Moradabad ",stations_info.csv,,,,,,,
+UP048,Uttar_Pradesh,Moradabad,UPPCB,"Jigar Colony, Moradabad ",stations_info.csv,,,,,,,
+UP049,Uttar_Pradesh,Moradabad,UPPCB,"Eco Herbal Park, Moradabad ",stations_info.csv,,,,,,,
+UP050,Uttar_Pradesh,Baghpat,UPPCB,"Sardar Patel Inter College, Baghpat ",stations_info.csv,,,,,,,
+UP051,Uttar_Pradesh,Firozabad,UPPCB,"Vibhab Nagar, Firozabad ",stations_info.csv,27.15092,78.39781,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP052,Uttar_Pradesh,Jhansi,UPPCB,"Shivaji Nagar, Jhansi ",stations_info.csv,25.49117,78.55842,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP053,Uttar_Pradesh,Bareilly,UPPCB,"Rajendra Nagar, Bareilly ",stations_info.csv,28.36678,79.43167,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP054,Uttar_Pradesh,Khurja,UPPCB,"Kalindi Kunj, Khurja ",stations_info.csv,28.25382,77.85535,Verified City Match,City-Level,,,Open-Meteo Geocoding
+UP055,Uttar_Pradesh,Moradabad,UPPCB,"Transport Nagar, Moradabad ",stations_info.csv,,,,,,,
+UP056,Uttar_Pradesh,Moradabad,UPPCB,"Kashiram Nagar, Moradabad ",stations_info.csv,,,,,,,
+UP057,Uttar_Pradesh,Bareilly,UPPCB,"Civil Lines, Bareilly ",stations_info.csv,28.36678,79.43167,Verified City Match,City-Level,,,Open-Meteo Geocoding
+WB001,West_Bengal,Haldia,WBPCB,"Priyambada Housing Estate, Haldia ",stations_info.csv,22.06046,88.10975,Verified City Match,City-Level,,,Open-Meteo Geocoding
+WB002,West_Bengal,Kolkata,WBPCB,"Victoria, Kolkata ",stations_info.csv,22.56263,88.36304,Verified City Match,City-Level,,,Open-Meteo Geocoding
+WB003,West_Bengal,Howrah,WBPCB,"Ghusuri, Howrah ",stations_info.csv,22.57688,88.31857,Verified City Match,City-Level,,,Open-Meteo Geocoding
+WB004,West_Bengal,Durgapur,WBPCB,"Sidhu Kanhu Indoor Stadium, Durgapur ",stations_info.csv,,,,,,,
+WB005,West_Bengal,Kolkata,WBPCB,"Rabindra Bharati University, Kolkata ",stations_info.csv,22.56263,88.36304,Verified City Match,City-Level,,,Open-Meteo Geocoding
+WB006,West_Bengal,Howrah,WBPCB,"Padmapukur, Howrah ",stations_info.csv,22.57688,88.31857,Verified City Match,City-Level,,,Open-Meteo Geocoding
+WB007,West_Bengal,Asansol,WBPCB,"Asansol Court Area, Asansol ",stations_info.csv,23.68333,86.98333,Verified City Match,City-Level,,,Open-Meteo Geocoding
+WB008,West_Bengal,Siliguri,WBPCB,"Ward 32 Bapupara, Siliguri ",stations_info.csv,26.71004,88.42851,Verified City Match,City-Level,,,Open-Meteo Geocoding
+WB009,West_Bengal,Kolkata,WBPCB,"Fort William, Kolkata ",stations_info.csv,22.56263,88.36304,Verified City Match,City-Level,,,Open-Meteo Geocoding
+WB010,West_Bengal,Howrah,WBPCB,"Belur Math, Howrah ",stations_info.csv,22.57688,88.31857,Verified City Match,City-Level,,,Open-Meteo Geocoding
+WB011,West_Bengal,Kolkata,WBPCB,"Jadavpur, Kolkata ",stations_info.csv,22.56263,88.36304,Verified City Match,City-Level,,,Open-Meteo Geocoding
+WB012,West_Bengal,Kolkata,WBPCB,"Rabindra Sarobar, Kolkata ",stations_info.csv,22.56263,88.36304,Verified City Match,City-Level,,,Open-Meteo Geocoding
+WB013,West_Bengal,Kolkata,WBPCB,"Bidhannagar, Kolkata ",stations_info.csv,22.56263,88.36304,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AP01,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+WB014,West_Bengal,Kolkata,WBPCB,"Ballygunge, Kolkata ",stations_info.csv,22.56263,88.36304,Verified City Match,City-Level,,,Open-Meteo Geocoding
+AP02,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AP03,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AP04,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AP05,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AP06,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AP07,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AP08,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AP09,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AP10,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AP11,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AP12,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AP13,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AP14,Andhra_Pradesh,,,,Existing_Verified_State,,,,,,,
+AS01,Assam,,,,Existing_Verified_State,,,,,,,
+AS02,Assam,,,,Existing_Verified_State,,,,,,,
+AS03,Assam,,,,Existing_Verified_State,,,,,,,

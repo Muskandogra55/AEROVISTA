@@ -1,0 +1,316 @@
+{% extends "base.html" %}
+{% block title %}Overview | AEROVISTA{% endblock %}
+
+{% block head %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css">
+{% endblock %}
+
+
+
+{% block content %}
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> INDIA AIR QUALITY INTELLIGENCE</div>
+        <h1>Understand the air.<br><span>See the bigger picture.</span></h1>
+        <p class="hero-description">
+            Explore historical PM2.5 measurements across monitoring stations in India
+            and discover what our forecasting model can tell us.
+        </p>
+        <div class="hero-actions">
+            <a class="btn btn-primary" href="/stations">Explore monitoring stations <span aria-hidden="true">&#8594;</span></a>
+            <a class="btn btn-quiet" href="/forecast">Explore forecasting <span aria-hidden="true">&#8594;</span></a>
+        </div>
+        <div class="hero-note"><span class="status-dot"></span> Data-led environmental insights</div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="hero-globe">
+            <div class="globe-grid"></div>
+            <div class="globe-continent">INDIA</div>
+            <div class="globe-point point-one"></div>
+            <div class="globe-point point-two"></div>
+            <div class="globe-point point-three"></div>
+            <div class="globe-point point-four"></div>
+        </div>
+        <div class="art-caption"><span class="caption-pulse"></span> MONITORING THE ATMOSPHERE</div>
+    </div>
+</section>
+
+<section class="content-section overview-section">
+    <div class="section-heading">
+        <div>
+            <div class="eyebrow dark-eyebrow">THE DATA LANDSCAPE</div>
+            <h2>India, in perspective.</h2>
+            <p class="section-subtitle">A snapshot of the historical dataset powering AEROVISTA.</p>
+        </div>
+        <div class="data-tag"><span class="status-dot"></span> Historical data</div>
+    </div>
+
+    <div id="overview-status" class="inline-status">Loading dataset overview?</div>
+
+    <div class="stats-grid">
+        <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">DATA RECORDS</span><span class="stat-icon">&#9670;</span></div>
+            <div class="stat-value" id="stat-records">?</div>
+            <div class="stat-foot">PM2.5 observations</div>
+        </article>
+        <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">MONITORING STATIONS</span><span class="stat-icon">&#9670;</span></div>
+            <div class="stat-value" id="stat-stations">?</div>
+            <div class="stat-foot">Unique station identifiers</div>
+        </article>
+        <article class="stat-card">
+            <div class="stat-top"><span class="stat-label">STATES & REGIONS</span><span class="stat-icon">&#9670;</span></div>
+            <div class="stat-value" id="stat-states">?</div>
+            <div class="stat-foot">Represented in the dataset</div>
+        </article>
+        <article class="stat-card stat-card-accent">
+            <div class="stat-top"><span class="stat-label">AVERAGE PM2.5</span><span class="stat-icon">&#9670;</span></div>
+            <div class="stat-value" id="stat-mean">?</div>
+            <div class="stat-foot">&micro;g/m&sup3; &middot; dataset-wide mean</div>
+        </article>
+    </div>
+</section>
+
+
+
+<section class="content-section cpcb-live-section" id="cpcb-live-section">
+    <div class="section-heading">
+        <div>
+            <div class="eyebrow dark-eyebrow">OFFICIAL CPCB DATA FEED</div>
+            <h2>Air quality across India, updated.</h2>
+            <p class="section-subtitle">
+                Latest available station-level PM2.5 readings from the
+                Government of India's data.gov.in CPCB dataset.
+            </p>
+        </div>
+        <div class="cpcb-source-tag">
+            <span class="cpcb-source-dot"></span>
+            CPCB station readings
+        </div>
+    </div>
+
+    <div class="cpcb-panel">
+        <div class="cpcb-toolbar">
+            <div class="cpcb-summary">
+                <div class="cpcb-count-card">
+                    <span class="cpcb-meta-label">STATIONS AVAILABLE</span>
+                    <strong id="cpcb-station-count">?</strong>
+                </div>
+                <div class="cpcb-update-card">
+                    <span class="cpcb-meta-label">LATEST SOURCE UPDATE</span>
+                    <strong id="cpcb-source-update">Waiting for data</strong>
+                </div>
+            </div>
+
+            <button type="button" class="cpcb-refresh-btn" id="cpcb-refresh">
+                <span aria-hidden="true">&#8635;</span> Refresh readings
+            </button>
+        </div>
+
+        <div class="cpcb-table-tools">
+            <label class="cpcb-search-wrap" for="cpcb-search">
+                <span aria-hidden="true">?</span>
+                <input
+                    type="search"
+                    id="cpcb-search"
+                    placeholder="Search station, city or state..."
+                    autocomplete="off"
+                >
+            </label>
+            <div class="cpcb-result-count" id="cpcb-result-count">
+                Loading CPCB readings...
+            </div>
+        </div>
+
+        <div class="cpcb-table-wrap">
+            <table class="cpcb-table">
+                <thead>
+                    <tr>
+                        <th>MONITORING STATION</th>
+                        <th>CITY</th>
+                        <th>STATE</th>
+                        <th>PM2.5</th>
+                        <th>SOURCE UPDATE</th>
+                    </tr>
+                </thead>
+                <tbody id="cpcb-readings-body">
+                    <tr>
+                        <td colspan="5" class="cpcb-table-message">
+                            Connecting to the CPCB data feed...
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="cpcb-footnote">
+            Source: data.gov.in – CPCB. Values are pollutant-level PM2.5
+            averages in &micro;g/m&sup3;, not official AQI values. Source timestamps
+            indicate the latest reported station update; they may differ
+            between stations.
+            <span id="cpcb-fetch-time"></span>
+        </div>
+    </div>
+</section>
+
+<section class="content-section map-section">
+    <div class="section-heading">
+        <div>
+            <div class="eyebrow dark-eyebrow">GEOGRAPHIC EXPLORATION</div>
+            <h2>Explore India's monitoring network.</h2>
+            <p class="section-subtitle">
+                Search, zoom and select monitoring stations to inspect their historical information.
+            </p>
+        </div>
+        <div class="map-count" id="map-count">Loading stations...</div>
+    </div>
+
+    <div class="map-explorer">
+        <div class="map-main">
+            <div class="map-toolbar map-toolbar-new">
+                <div><span class="map-live-dot"></span> INTERACTIVE STATION MAP</div>
+                <div class="map-toolbar-actions">
+                    <button type="button" class="map-control-btn" id="reset-map">Reset view</button>
+                </div>
+            </div>
+
+            <div class="map-search-bar">
+                <div class="map-search-input-wrap">
+                    <span class="search-symbol">&#128269;</span>
+                    <input
+                        type="search"
+                        id="station-map-search"
+                        placeholder="Search station ID, city or state..."
+                        autocomplete="off"
+                        list="station-search-options"
+                    >
+                    <datalist id="station-search-options"></datalist>
+                </div>
+                <button type="button" class="map-search-btn" id="station-search-btn">
+                    Find station
+                </button>
+            </div>
+
+            <div id="india-map" role="application"
+                 aria-label="Interactive map of Indian air quality monitoring stations"></div>
+
+            <div class="map-legend">
+                <span><i class="legend-dot low"></i> Lower average</span>
+                <span><i class="legend-dot medium"></i> Moderate average</span>
+                <span><i class="legend-dot high"></i> Higher average</span>
+                <span class="legend-note">Indicative PM2.5 averages, not official AQI categories</span>
+            </div>
+        </div>
+
+        <aside class="station-detail-panel" id="station-detail-panel">
+            <div class="detail-panel-top">
+                <div class="detail-icon">&#9670;</div>
+                <div>
+                    <div class="detail-kicker">STATION INSPECTOR</div>
+                    <h3 id="detail-heading">Explore a station</h3>
+                </div>
+            </div>
+
+            <div id="station-empty-state" class="station-empty-state">
+                <div class="empty-map-symbol">?</div>
+                <h4>Your station details appear here</h4>
+                <p>Select a marker on the map or search for a station to inspect its information.</p>
+            </div>
+
+            <div id="station-detail-content" hidden>
+                <div class="selected-station-name" id="detail-station-id">?</div>
+                <div class="selected-station-location" id="detail-location">?</div>
+
+                <div class="detail-divider"></div>
+
+                <div class="detail-data-label">HISTORICAL AVERAGE PM2.5</div>
+                <div class="detail-pm-value">
+                    <span id="detail-pm25">?</span>
+                    <small>&micro;g/m&sup3;</small>
+                </div>
+                <div class="detail-data-note">Station average from available stored observations</div>
+
+                <div class="detail-info-grid">
+                    <div>
+                        <span>Station ID</span>
+                        <strong id="detail-id-small">?</strong>
+                    </div>
+                    <div>
+                        <span>City</span>
+                        <strong id="detail-city">?</strong>
+                    </div>
+                    <div>
+                        <span>State</span>
+                        <strong id="detail-state">?</strong>
+                    </div>
+                    <div>
+                        <span>Coordinates</span>
+                        <strong id="detail-coordinates">?</strong>
+                    </div>
+                </div>
+
+
+                <div class="detail-divider"></div>
+
+                <section class="station-live-history" id="station-live-history"
+                         aria-live="polite">
+                    <div class="live-history-heading">
+                        <div>
+                            <div class="detail-data-label">CPCB STORED OBSERVATIONS</div>
+                            <h4>Recent PM2.5 readings</h4>
+                        </div>
+                        <span class="live-history-count" id="live-history-count">?</span>
+                    </div>
+
+                    <p class="live-history-identity" id="live-history-identity">
+                        Candidate station identity has not been independently verified.
+                    </p>
+
+                    <div class="live-history-status" id="live-history-status">
+                        Select a station to load its CPCB history.
+                    </div>
+
+                    <div class="live-history-chart" id="live-history-chart" hidden></div>
+                    <div class="live-history-range" id="live-history-range"></div>
+
+                    <p class="live-history-footnote">
+                        Stored CPCB observations only. This chart is not a forecast.
+                        Candidate station matches are not independently verified.
+                    </p>
+                </section>
+
+                <button type="button" class="map-locate-btn" id="locate-selected-station">
+                    &#8594; Locate on map
+                </button>
+                <a class="station-explore-link" id="open-station-page" href="/stations">
+                    Explore station data <span aria-hidden="true">&#8594;</span>
+                </a>
+            </div>
+
+            <div class="detail-panel-footer">
+                <span class="detail-footer-dot"></span>
+                Historical dataset &middot; Not live sensor data
+            </div>
+        </aside>
+    </div>
+</section>
+
+<section class="content-section insight-strip">
+    <div class="insight-symbol">&#10024;</div>
+    <div>
+        <div class="eyebrow dark-eyebrow">A NOTE ON THE DATA</div>
+        <h3>Historical measurements. Transparent predictions.</h3>
+        <p>This platform analyses stored observations. Forecasts are generated by a machine-learning model from the latest available station record; they are not live sensor readings.</p>
+    </div>
+    <a href="/performance" class="text-link">Explore model evaluation &#8594;</a>
+</section>
+{% endblock %}
+
+{% block scripts %}
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+<script src="{{ url_for('static', filename='js/home.js') }}"></script>
+{% endblock %}

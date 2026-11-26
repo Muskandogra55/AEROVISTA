@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}Model Performance | AEROVISTA{% endblock %}
+{% block content %}
+<section class="page-hero">
+    <div class="eyebrow dark-eyebrow">MODEL TRANSPARENCY</div>
+    <h1>Measure the model honestly.</h1>
+    <p>Review the evaluation results and limitations behind the AEROVISTA PM2.5 forecasting model.</p>
+</section>
+<section class="page-content">
+    <div id="performance-status" class="page-status">Loading evaluation report&hellip;</div>
+    <div class="panel chart-panel">
+        <div class="panel-heading"><div><div class="eyebrow dark-eyebrow">EVALUATION RESULTS</div><h2>Model metrics</h2></div><span class="small-muted">Lower MAE / RMSE is better &middot; Higher R&sup2; is better</span></div>
+        <div class="table-scroll"><table><thead><tr><th>DATASET</th><th>GROUP</th><th>MODEL</th><th>ROWS</th><th>MAE</th><th>RMSE</th><th>R&sup2;</th></tr></thead><tbody id="metrics-rows"><tr><td colspan="7">Loading metrics&hellip;</td></tr></tbody></table></div>
+    </div>
+    <div class="panel report-panel">
+        <div class="eyebrow dark-eyebrow">INTERPRETATION</div>
+        <h2>What these results mean</h2>
+        <div id="report-summary" class="report-content">Loading report details?</div>
+    </div>
+    <div class="limitations-panel">
+        <div class="eyebrow dark-eyebrow">IMPORTANT LIMITATIONS</div>
+        <h2>What this model does not claim.</h2>
+        <ul>
+            <li>It does not receive live sensor or real-time government API data.</li>
+            <li>A one-hour estimate is not a full weather or atmospheric forecast.</li>
+            <li>Performance can vary between stations and datasets.</li>
+            <li>Indicative PM2.5 levels are not official 24-hour AQI calculations.</li>
+            <li>Evaluation results do not guarantee future prediction accuracy.</li>
+        </ul>
+    </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/pages.js') }}"></script>
+{% endblock %}
